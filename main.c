@@ -110,7 +110,7 @@ int main(void)
         }
     }
 
-    printf("Situacao final\n");
+    printf("Situaçao final\n");
     for (int i = 0; i < CHECKOUTS; i++)
     {
         if (!abertos[i])
